@@ -48,9 +48,6 @@ Folders 01 to 04 run on an ordinary laptop with no downloads, and are saved with
 - The data in folders 01 to 04 are simulated, so that I know the right answer. They say nothing about real patients.
 - This is learning code. It is not a medical device and must not be used for clinical decisions.
 
-## How this was made
-
-I put this repository together with help from an AI assistant (Claude) for structuring the notebooks and writing the code and notes, based on my coursework.
 
 ## Licence
 
