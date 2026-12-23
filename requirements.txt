@@ -1,0 +1,8 @@
+numpy>=1.24
+matplotlib>=3.7
+jupyterlab>=4.0
+# only for the notebooks in 05-kaggle-projects (already installed on Kaggle)
+torch>=2.3
+torchvision>=0.18
+nibabel>=5.0
+pillow>=10.0
